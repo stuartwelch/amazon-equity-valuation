@@ -1,0 +1,5 @@
+AMZN_DCF.xlsx WACC rebuilt 11.3064% | workbook 11.3064%
+   Bear  rebuilt $96.7275 | workbook $96.7275 | difference -0.000000
+   Base  rebuilt $210.0824 | workbook $210.0824 | difference -0.000000
+   Bull  rebuilt $345.0835 | workbook $345.0835 | difference +0.000000
+AMZN comps medians [27.13, 17.13, 6.89] base 243.5139 243.513896475133 P/E value 203.03 EV/EBITDA value 284.0
