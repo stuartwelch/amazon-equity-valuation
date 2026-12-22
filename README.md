@@ -2,7 +2,7 @@
 
 Segment-level DCF, trading comparables, five-year ratio analysis and a peer screener, joined in one stock report.
 
-**[Project page](https://stuartwelch52.github.io/projects/amazon.html)** | **[Portfolio](https://stuartwelch52.github.io/)** | **[Methodology](METHODOLOGY.md)** | **[Data sources](DATA_SOURCES.md)** | **[Verification](VERIFICATION.md)**
+**[Project page](https://stuartwelch.github.io/projects/amazon.html)** | **[Portfolio](https://stuartwelch.github.io/)** | **[Methodology](METHODOLOGY.md)** | **[Data sources](DATA_SOURCES.md)** | **[Verification](VERIFICATION.md)**
 
 ## Summary
 
@@ -24,11 +24,11 @@ The model signal uses the probability-weighted value (25% bear, 50% base, 25% bu
 
 | File | Contents |
 |---|---|
-| [AMZN_Combined_Stock_Report.xlsx](https://github.com/Stuartwelch52/amazon-equity-valuation/raw/main/workbooks/AMZN_Combined_Stock_Report.xlsx) | Combined stock report |
-| [AMZN_DCF.xlsx](https://github.com/Stuartwelch52/amazon-equity-valuation/raw/main/workbooks/AMZN_DCF.xlsx) | DCF model |
-| [AMZN_Comparable_Companies.xlsx](https://github.com/Stuartwelch52/amazon-equity-valuation/raw/main/workbooks/AMZN_Comparable_Companies.xlsx) | Comparable companies |
-| [AMZN_Financial_Ratios.xlsx](https://github.com/Stuartwelch52/amazon-equity-valuation/raw/main/workbooks/AMZN_Financial_Ratios.xlsx) | Financial ratio analyzer, FY2021 to FY2025 |
-| [AMZN_Peers_Stock_Screener.xlsx](https://github.com/Stuartwelch52/amazon-equity-valuation/raw/main/workbooks/AMZN_Peers_Stock_Screener.xlsx) | Peer screener |
+| [AMZN_Combined_Stock_Report.xlsx](https://github.com/stuartwelch/amazon-equity-valuation/raw/main/workbooks/AMZN_Combined_Stock_Report.xlsx) | Combined stock report |
+| [AMZN_DCF.xlsx](https://github.com/stuartwelch/amazon-equity-valuation/raw/main/workbooks/AMZN_DCF.xlsx) | DCF model |
+| [AMZN_Comparable_Companies.xlsx](https://github.com/stuartwelch/amazon-equity-valuation/raw/main/workbooks/AMZN_Comparable_Companies.xlsx) | Comparable companies |
+| [AMZN_Financial_Ratios.xlsx](https://github.com/stuartwelch/amazon-equity-valuation/raw/main/workbooks/AMZN_Financial_Ratios.xlsx) | Financial ratio analyzer, FY2021 to FY2025 |
+| [AMZN_Peers_Stock_Screener.xlsx](https://github.com/stuartwelch/amazon-equity-valuation/raw/main/workbooks/AMZN_Peers_Stock_Screener.xlsx) | Peer screener |
 
 ## Screenshots
 
@@ -64,6 +64,6 @@ The model signal uses the probability-weighted value (25% bear, 50% base, 25% bu
 
 ## About
 
-Built by Stuart Welch. [LinkedIn](https://www.linkedin.com/in/stuartwwelch/) | [Portfolio](https://stuartwelch52.github.io/)
+Built by Stuart Welch. [LinkedIn](https://www.linkedin.com/in/stuartwwelch/) | [Portfolio](https://stuartwelch.github.io/)
 
 Educational analysis based on public information. Not investment advice. Results are dated and depend on the assumptions shown.
