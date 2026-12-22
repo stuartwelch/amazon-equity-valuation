@@ -6,7 +6,7 @@ Segment-level DCF, trading comparables, five-year ratio analysis and a peer scre
 
 ## Summary
 
-At $269.62, Amazon trades above my blended value of $227.56. The DCF gives $215.49 (probability-weighted) and the peer comparison in the report agrees on direction. The business itself is strong: 12 of 14 financial health checks pass.
+At $269.62, Amazon trades above the blended value of $227.56. The DCF gives $215.49 (probability-weighted) and the peer comparison in the report agrees on direction. The business itself is strong: 12 of 14 financial health checks pass.
 
 | Company | Method | Price | Bear | Base | Bull | Base vs. price | Model signal | Valued |
 |---|---|---:|---:|---:|---:|---:|---|---|
@@ -16,7 +16,7 @@ The model signal uses the probability-weighted value (25% bear, 50% base, 25% bu
 
 ## Key findings
 
-- **What the price assumes:** The market price needs about 5.8% perpetual growth, against my 3.0%.
+- **What the price assumes:** The market price needs about 5.8% perpetual growth, against a base case of 3.0%.
 - **What failed:** Current ratio (1.05 against a 1.20 benchmark) and free cash flow margin (1.6% against 5.0%). Capital spending rose from $55.4bn in 2021 to $128.3bn in 2025.
 - **How firm it is:** 6 of 25 tested WACC and growth combinations land above the price. The DCF decision holds under every scenario weighting tested.
 
